@@ -1,45 +1,45 @@
 # Algoritmos
 
-Exercícios de lógica de programação em [Calango](https://sae.unb.br/cae/conteudo/unbfga/cb/new_ambientedealgoritmo.html) (português estruturado). O repositório reúne seis arquivos `.clg` — a extensão nativa do ambiente Calango — sem README até agora.
+Programming logic exercises written in [Calango](https://sae.unb.br/cae/conteudo/unbfga/cb/new_ambientedealgoritmo.html) (structured Portuguese). The repository contains six `.clg` files — the native extension of the Calango environment.
 
-Os algoritmos são programas interativos de console: pedem dados, validam a entrada e exibem o resultado.
+These algorithms are interactive console programs: they read input, validate it, and print the result.
 
-## Como executar
+## How to run
 
-O Calango é um ambiente Java (editor + interpretador). É preciso ter o JRE instalado.
+Calango is a Java environment (editor + interpreter). A JRE must be installed.
 
-1. Baixe o `Calango.jar` (versão histórica 1.1, usada em cursos da UnB/FGA, ou uma distribuição mantida pela comunidade, como a de [GeovanaRamos/calango](https://github.com/GeovanaRamos/calango)).
-2. Execute o ambiente, por exemplo:
+1. Download `Calango.jar` (historical version 1.1, used in UnB/FGA courses, or a community distribution such as [GeovanaRamos/calango](https://github.com/GeovanaRamos/calango)).
+2. Start the environment, for example:
 
    ```bash
    java -jar Calango.jar
    ```
 
-3. No menu **Arquivo**, abra o `.clg` desejado.
-4. Execute com **F9** ou pelo menu **Algoritmo > Executar**.
-5. Informe os valores pedidos na janela de execução (console).
+3. In the **File** menu, open the `.clg` file you want to run.
+4. Run it with **F9** or **Algorithm > Run**.
+5. Enter the values requested in the execution window (console).
 
-Os arquivos `.clg` são texto puro e também podem ser lidos em qualquer editor, mas o interpretador do Calango é necessário para rodá-los.
+The `.clg` files are plain text and can also be opened in any editor, but the Calango interpreter is required to execute them.
 
-## Estrutura
+## Structure
 
-| Arquivo | Algoritmo | O que faz |
+| File | Algorithm | What it does |
 | --- | --- | --- |
-| `01.clg` | `horasMinutosSegundos` | Lê uma quantidade de horas e calcula os minutos (`horas * 60`) e os segundos (`horas * 3600`). O próprio arquivo registra o exemplo: 24 horas → 1440 minutos e 86400 segundos. |
-| `02.clg` | `pesquisaEntrePilotos` | Pesquisa de equipe favorita da Fórmula 1 (mínimo de 5 entrevistados). Votos: `F` Ferrari, `R` Red Bull, `W` Williams; qualquer outra tecla conta como outra equipe. Ao final, mostra o total de entrevistados e os votos das três equipes. Exibe "Outra equipe privilegiada!" somente se os votos de outras equipes forem **maiores** que a soma dos votos de Ferrari, Williams e Red Bull. |
-| `03.clg` | `semNome` | Consulta de DDD: 61 Brasília, 71 Salvador, 11 São Paulo, 21 Rio de Janeiro, 32 Juiz de Fora, 19 Campinas, 27 Vitória, 31 Belo Horizonte. Qualquer outro DDD cai em "Uma cidade no Brasil sem identificação...". |
-| `04.clg` | `semNome` | Pesquisa de popularidade no DF entre Brasiliense (`B`), Gama (`G`) e Ceilândia (`C`). Exige nome do entrevistador (não vazio) e no mínimo 10 entrevistados; votos inválidos são pedidos de novo. Ao final, declara o vencedor ou empate. |
-| `05.clg` | `semNome` | Levantamento de obras: nome, código de situação (1 a 6) e mês/ano de início. Situações: 1 concluída, 2 problemas no projeto, 3 atraso nos repasses, 4 greve, 5 falta de materiais, 6 falta de equipamentos. O mês (1–12) é escrito por extenso. |
-| `06.clg` | `semNome` | Levantamento do perfil do público de um cinema, organizado em funções e procedimentos. Para cada sessão lê título do filme, quantidade de pessoas, sexo e idade; classifica a faixa etária (criança 3–13, adolescente 14–17, adulto 18–64, idoso 65–100) e, no fim, compara a quantidade de maiores de idade do sexo feminino e masculino. |
+| `01.clg` | `horasMinutosSegundos` | Reads a number of hours and computes minutes (`hours * 60`) and seconds (`hours * 3600`). The file itself records the example: 24 hours → 1440 minutes and 86400 seconds. |
+| `02.clg` | `pesquisaEntrePilotos` | Favorite Formula 1 team survey (minimum of 5 respondents). Votes: `F` Ferrari, `R` Red Bull, `W` Williams; any other key counts as another team. At the end it shows the total number of respondents and the votes for the three teams. It prints "Outra equipe privilegiada!" only when votes for other teams are **greater** than the sum of Ferrari, Williams, and Red Bull votes. |
+| `03.clg` | `semNome` | Brazilian area-code (DDD) lookup: 61 Brasília, 71 Salvador, 11 São Paulo, 21 Rio de Janeiro, 32 Juiz de Fora, 19 Campinas, 27 Vitória, 31 Belo Horizonte. Any other DDD falls through to "Uma cidade no Brasil sem identificação...". |
+| `04.clg` | `semNome` | Popularity survey in the Federal District among Brasiliense (`B`), Gama (`G`), and Ceilândia (`C`). Requires a non-empty interviewer name and at least 10 respondents; invalid votes are requested again. At the end it declares a winner or a tie. |
+| `05.clg` | `semNome` | Construction-works survey: name, status code (1 to 6), and start month/year. Statuses: 1 completed, 2 design problems, 3 delayed transfers, 4 strike, 5 lack of materials, 6 lack of equipment. The month (1–12) is written in full. |
+| `06.clg` | `semNome` | Cinema audience profile, organized with functions and procedures. For each session it reads the movie title, number of people, sex, and age; classifies the age group (child 3–13, teenager 14–17, adult 18–64, older adult 65–100); and finally compares the number of legal-age female and male attendees. |
 
-## Observações lidas no código
+## Notes observed in the source
 
-Nada abaixo foi alterado nos arquivos `.clg`; são apenas comportamentos visíveis no fonte:
+Nothing below was changed in the `.clg` files; these are behaviors already visible in the source:
 
-- Em `05.clg`, a validação `enquanto(anoDaObra<2010 e anoDaObra>2019)` nunca entra no laço, porque um ano não pode ser menor que 2010 **e** maior que 2019 ao mesmo tempo. A mensagem do programa fala em intervalo entre 2010 e 2019, o que sugeriria `ou` no lugar de `e`.
-- Ainda em `05.clg`, o teste de ano bissexto usa divisão (`anoDaObra/4==0 ou anoDaObra/400`) em vez do resto da divisão (`mod` / `%`), então o resultado não corresponde à regra usual de ano bissexto.
-- Em `02.clg`, a quantidade de votos de "outra equipe" é acumulada, mas não é impressa no resumo final — só entra na condição de "equipe privilegiada" descrita acima.
+- In `05.clg`, the validation `enquanto(anoDaObra<2010 e anoDaObra>2019)` never enters the loop, because a year cannot be both less than 2010 **and** greater than 2019. The program message describes a range between 2010 and 2019, which would suggest `ou` instead of `e`.
+- Still in `05.clg`, the leap-year test uses division (`anoDaObra/4==0 ou anoDaObra/400`) instead of the remainder (`mod` / `%`), so the result does not match the usual leap-year rule.
+- In `02.clg`, the vote count for "another team" is accumulated but is not printed in the final summary — it is only used in the "privileged team" condition described above.
 
-## Licença
+## License
 
-O repositório não declara uma licença.
+This repository does not declare a license.
